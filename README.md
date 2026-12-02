@@ -1,4 +1,3 @@
-# 💫 About Me:
 👋 Hi, I'm  a computer science engineer (State Engineer, Web & Information Systems) from Algeria.<br><br>💻 I enjoy building web applications, working with databases, and creating tools that solve everyday problems.<br><br>🧩 Currently working on Window Stash, an open-source browser extension that saves your browser windows with all their tabs so you can restore them later. Contributions are welcome!<br><br>🌱 Always learning and open to collaborating on open-source projects.<br><br>🏥 Interested in health-tech and building useful web platforms. <br><br>🌍 Speaks Arabic, French and English. <br><br>📫 Reach me at: yacine.nourine@outlook.com
 
 
